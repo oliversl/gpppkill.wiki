@@ -1,5 +1,8 @@
 # gpppkill #
 
+## Summary ##
+gpppkill is a X11 program for Linux that terminates idle pppd connections
+
 ## About ##
 gpppkill is a program for Linux that terminates the ppp connection if:
   * it not receive a minimal amount of bytes during a certain amount of time.
@@ -14,3 +17,11 @@ http://www.pla.net.py/home/oliver/gpppkill/
 ## Contact info ##
 Get my email after a captcha at:
 http://tinymailto.com/oliver
+
+## External links ##
+gpppkill Home Page http://www.pla.net.py/home/oliver/gpppkill/
+Freshmeat page http://freshmeat.net/projects/gpppkill
+ohloh.net/gpppkill http://www.ohloh.net/projects/4937
+
+## Migrated from Google Code ##
+12-mar-2015
